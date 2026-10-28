@@ -11,6 +11,7 @@ export default defineConfig({
         layerloom: resolve(import.meta.dirname, 'projects/layerloom.html'),
         quillAndBoo: resolve(import.meta.dirname, 'projects/quill-and-boo.html'),
         auditor: resolve(import.meta.dirname, 'projects/shader-cost-auditor.html'),
+        wrongSideUpPrivacy: resolve(import.meta.dirname, 'wrong-side-up/privacy/index.html'),
       },
     },
   },
